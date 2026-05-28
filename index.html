@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Resume Builder</title>
+    <!-- Links your HTML to your CSS styling rules -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Left Side: Input Form Panel -->
+        <div class="form-side">
+            <h2>Enter Your Details</h2>
+            
+            <!-- Personal Info Fields -->
+            <div class="form-group">
+                <label for="input-name">Full Name</label>
+                <input type="text" id="input-name" placeholder="e.g. John Doe">
+            </div>
+
+            <div class="form-group">
+                <label for="input-email">Email Address</label>
+                <input type="email" id="input-email" placeholder="e.g. john@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="input-phone">Phone Number</label>
+                <input type="text" id="input-phone" placeholder="e.g. +91 9876543210">
+            </div>
+
+            <div class="form-group">
+                <label for="input-github">GitHub Profile Link</label>
+                <input type="text" id="input-github" placeholder="e.g. github.com/yourusername">
+            </div>
+
+            <div class="form-group">
+                <label for="input-linkedin">LinkedIn Profile Link</label>
+                <input type="text" id="input-linkedin" placeholder="e.g. linkedin.com/in/yourusername">
+            </div>
+
+            <!-- Professional Summary Block -->
+            <div class="form-group">
+                <label for="input-summary">Professional Objective / Summary</label>
+                <textarea id="input-summary" rows="3" placeholder="Briefly describe your career goals and technical focus..."></textarea>
+            </div>
+
+            <!-- Education Block -->
+            <div class="form-group">
+                <label for="input-education">Education (Degree & University)</label>
+                <input type="text" id="input-education" placeholder="e.g. B.Tech in Computer Science, ABC University">
+            </div>
+
+            <!-- Experience / Projects Block -->
+            <div class="form-group">
+                <label for="input-experience">Work Experience / Projects</label>
+                <textarea id="input-experience" rows="4" placeholder="Detail your role, responsibilities, or engineering projects..."></textarea>
+            </div>
+
+            <!-- Skills Block -->
+            <div class="form-group">
+                <label for="input-skills">Technical Skills</label>
+                <input type="text" id="input-skills" placeholder="e.g. HTML, CSS, JavaScript, C, Git">
+            </div>
+
+            <!-- Print Button -->
+            <button id="btn-print" class="download-btn">Download Resume PDF</button>
+        </div>
+
+        <!-- Right Side: Live Resume Paper Preview Panel -->
+        <div class="preview-side">
+            <div class="resume-paper">
+                <!-- Resume Top Header -->
+                <h1 id="preview-name">YOUR NAME</h1>
+                
+                <!-- Central Contact Info Bar -->
+                <div class="resume-contact">
+                    <span id="preview-email">email@example.com</span> | 
+                    <span id="preview-phone">phone number</span> | 
+                    <span id="preview-github">github link</span> | 
+                    <span id="preview-linkedin">linkedin link</span>
+                </div>
+
+                <hr class="resume-divider">
+
+                <!-- Split Resume Content Sections -->
+                <div class="resume-section">
+                    <h3>Objective</h3>
+                    <p id="preview-summary">Your professional summary will appear here...</p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Education</h3>
+                    <p id="preview-education">Your education details will appear here...</p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Experience & Projects</h3>
+                    <p id="preview-experience">Your project or work details will appear here...</p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Technical Skills</h3>
+                    <p id="preview-skills">Your skills will appear here...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Links your HTML to your real-time JavaScript functionality -->
+    <script src="script.js"></script>
+</body>
+</html>
